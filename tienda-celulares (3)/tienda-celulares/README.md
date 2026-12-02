@@ -1,8 +1,8 @@
 # CeluMundo
 
-Página web de una tienda de celulares. Proyecto final de Mantenimiento de Computadores y Desarrollo de Aplicaciones Web.
+Página web de una tienda de celulares. Proyecto final de Mantenimiento de Computadores y Desarrollo de Aplicaciones Web.Como proyecto final hicimos una pagina web ambientada en dispositivos moviles, con las tecnologias vistas en clase
 
-Página: https://TU-USUARIO.github.io/NOMBRE-DEL-REPO/
+
 
 ## Tecnologías
 
@@ -13,5 +13,5 @@ Página: https://TU-USUARIO.github.io/NOMBRE-DEL-REPO/
 
 ## Integrantes
 
-- Integrante 1: HTML y CSS
-- Integrante 2: JavaScript
+- Josue Ortiz Ascion: HTML
+- Integrante 2: CSS y JavaScript
